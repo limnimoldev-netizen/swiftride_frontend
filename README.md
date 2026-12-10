@@ -34,3 +34,82 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+
+
+
+swiftride_frontend/
+│
+├── app/                         # Website pages and routes
+│   ├── layout.tsx
+│   ├── page.tsx                 # Home
+│   ├── globals.css
+│   │
+│   ├── auth/
+│   │   ├── login/
+│   │   │   └── page.tsx
+│   │   └── register/
+│   │       └── page.tsx
+│   │
+│   ├── trips/
+│   │   ├── page.tsx
+│   │   └── trip-detail/
+│   │       └── page.tsx
+│   │
+│   ├── seat-selection/
+│   │   └── page.tsx
+│   │
+│   ├── booking-confirmation/
+│   │   └── page.tsx
+│   │
+│   ├── my-bookings/
+│   │   └── page.tsx
+│   │
+│   ├── profile/
+│   │   └── page.tsx
+│   │
+│   └── admin/
+│       ├── dashboard/
+│       │   └── page.tsx
+│       ├── buses-management/
+│       │   └── page.tsx
+│       ├── routes-management/
+│       │   └── page.tsx
+│       ├── schedules-management/
+│       │   └── page.tsx
+│       ├── bookings-management/
+│       │   └── page.tsx
+│       └── customers-management/
+│           └── page.tsx
+│
+├── components/                  # Reusable React components
+│   ├── layout/
+│   ├── ui/
+│   ├── home/
+│   ├── auth/
+│   ├── trips/
+│   ├── booking/
+│   ├── profile/
+│   └── admin/
+│
+├── services/                    # API communication
+│
+├── types/                       # TypeScript types
+│
+├── hooks/                       # Custom React hooks
+│
+├── context/                     # Shared application state
+│
+├── lib/                          # Helper functions
+│
+├── constants/                    # Fixed values
+│
+├── public/                       # Static files
+│   ├── images/
+│   └── icons/
+│
+├── package.json
+├── tsconfig.json
+├── next.config.ts
+├── eslint.config.mjs
+└── .gitignore
